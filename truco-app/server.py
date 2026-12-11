@@ -95,6 +95,7 @@ async def ws_room(ws: WebSocket, code: str):
       if t == "hello":
         token = str(msg.get("token") or "")[:64]
         conns[code].append((ws, token))
+        if token and room.host_token is None: room.host_token = token
         s = room.seat_by_token(token)
         if s: s.connected += 1
         room.touch(); continue
@@ -141,4 +142,4 @@ async def sweeper():
 
 if __name__ == "__main__":
   import uvicorn
-  uvicorn.run(app, host=None, port=int(os.environ.get("PORT", 8765)), log_level="warning")   # host=None: one socket per family — Firefox opens ws://localhost on ::1 first and backs off (~10-60 s) on a refused websocket
+  uvicorn.run(app, host=None, port=int(os.environ.get("PORT", 8766)), log_level="warning")   # host=None: one socket per family — Firefox opens ws://localhost on ::1 first and backs off (~10-60 s) on a refused websocket

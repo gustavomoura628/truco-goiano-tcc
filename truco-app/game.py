@@ -92,21 +92,22 @@ class Room:
       prev.kind, prev.token, prev.name, conn = "empty", None, "", prev.connected; prev.connected = 0
       s.connected = conn
     s.kind, s.token, s.name = "human", token, (name or "").strip()[:16]
-    if self.host_token is None or not self.seat_by_token(self.host_token): self.host_token = token
+    if self.host_token is None: self.host_token = token
     if self.phase == "playing": self.thinking = None; self.schedule()
     self.touch()
   def stand(self, token):
     s = self.seat_by_token(token)
     if s: s.kind, s.token, s.name = "empty", None, ""
     if self.host_token == token:
-      h = self.humans(); self.host_token = h[0].token if h else None
+      h = self.humans(); self.host_token = h[0].token if h else token
     self.touch()
   def set_kind(self, seat_i, kind):
     s = self.seats[seat_i]
     if s.kind == "human" and s.connected: return "Tem alguém sentado aí"
     s.kind, s.token, s.name = kind, None, ""
     if self.host_token and not self.seat_by_token(self.host_token):
-      h = self.humans(); self.host_token = h[0].token if h else None
+      h = self.humans()
+      if h: self.host_token = h[0].token
     if self.phase == "playing": self.schedule()
     self.touch()
   def set_policy(self, team, pid):

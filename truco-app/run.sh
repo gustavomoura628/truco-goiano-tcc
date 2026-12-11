@@ -5,7 +5,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 mkdir -p data
-PORT=${PORT:-8765}
+PORT=${PORT:-8766}
 if [ -n "${PYTHON:-}" ]; then
   PY="$PYTHON"
 elif [ -x ".venv/bin/python" ]; then
