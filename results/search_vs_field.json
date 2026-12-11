@@ -1,0 +1,172 @@
+{
+ "ppo_long_v1+search(K=16,bayes,b=3)|ppo_long_v1": {
+  "mpd": 286.62109375,
+  "ci95_paired": 65.90001881122589,
+  "mpd_as_mao": 168.701171875,
+  "mpd_as_pe": 404.541015625,
+  "win": 52.20947265625,
+  "loss": 47.75390625,
+  "deals": 8192,
+  "s": 42
+ },
+ "ppo_long_v1+search(K=16,bayes,b=3)|ppo_long_v2": {
+  "mpd": 180.0537109375,
+  "ci95_paired": 62.068045884370804,
+  "mpd_as_mao": 68.603515625,
+  "mpd_as_pe": 291.50390625,
+  "win": 50.8544921875,
+  "loss": 49.0966796875,
+  "deals": 8192,
+  "s": 42
+ },
+ "ppo_long_v1+search(K=16,bayes,b=3)|ppo_exploit_v1": {
+  "mpd": -118.7744140625,
+  "ci95_paired": 63.928551375865936,
+  "mpd_as_mao": -210.9375,
+  "mpd_as_pe": -26.611328125,
+  "win": 46.6064453125,
+  "loss": 53.38134765625,
+  "deals": 8192,
+  "s": 43
+ },
+ "ppo_long_v1+search(K=16,bayes,b=3)|ppo_loser": {
+  "mpd": 1737.548828125,
+  "ci95_paired": 68.60632345080376,
+  "mpd_as_mao": 1795.8984375,
+  "mpd_as_pe": 1679.19921875,
+  "win": 79.52880859375,
+  "loss": 20.47119140625,
+  "deals": 8192,
+  "s": 44
+ },
+ "ppo_long_v1+search(K=16,bayes,b=3)|trucorunner": {
+  "mpd": 491.455078125,
+  "ci95_paired": 32.415049001574516,
+  "mpd_as_mao": 444.3359375,
+  "mpd_as_pe": 538.57421875,
+  "win": 69.8486328125,
+  "loss": 30.1513671875,
+  "deals": 8192,
+  "s": 38
+ },
+ "ppo_long_v1+search(K=16,bayes,b=3)|random": {
+  "mpd": 1613.28125,
+  "ci95_paired": 108.14602077007294,
+  "mpd_as_mao": 1327.1484375,
+  "mpd_as_pe": 1899.4140625,
+  "win": 47.96142578125,
+  "loss": 52.03857421875,
+  "deals": 8192,
+  "s": 44
+ },
+ "ppo_long_v1+search(K=16,bayes,b=3)|maxcard": {
+  "mpd": 1360.595703125,
+  "ci95_paired": 53.64919811487198,
+  "mpd_as_mao": 1222.16796875,
+  "mpd_as_pe": 1499.0234375,
+  "win": 69.64111328125,
+  "loss": 30.28564453125,
+  "deals": 8192,
+  "s": 39
+ },
+ "ppo_long_v1+search(K=16,bayes,b=3)|maniac": {
+  "mpd": 3250.9765625,
+  "ci95_paired": 164.40011203289032,
+  "mpd_as_mao": 2583.0078125,
+  "mpd_as_pe": 3918.9453125,
+  "win": 42.1142578125,
+  "loss": 57.8857421875,
+  "deals": 8192,
+  "s": 41
+ },
+ "ppo_long_v1+search(K=256,argmax)|ppo_long_v1": {
+  "mpd": 348.14453125,
+  "ci95_paired": 62.66222566366196,
+  "mpd_as_mao": 222.412109375,
+  "mpd_as_pe": 473.876953125,
+  "win": 52.81982421875,
+  "loss": 47.15576171875,
+  "deals": 8192,
+  "s": 71
+ },
+ "ppo_long_v1+search(K=256,argmax)|ppo_long_v2": {
+  "mpd": 164.9169921875,
+  "ci95_paired": 63.602382987737656,
+  "mpd_as_mao": 26.3671875,
+  "mpd_as_pe": 303.466796875,
+  "win": 49.951171875,
+  "loss": 50.0,
+  "deals": 8192,
+  "s": 72
+ },
+ "ppo_long_v1+search(K=256,argmax)|ppo_exploit_v1": {
+  "mpd": -2.685546875,
+  "ci95_paired": 60.64964674413204,
+  "mpd_as_mao": -144.53125,
+  "mpd_as_pe": 139.16015625,
+  "win": 48.57177734375,
+  "loss": 51.40380859375,
+  "deals": 8192,
+  "s": 73
+ },
+ "ppo_long_v1+search(K=256,argmax)|ppo_loser": {
+  "mpd": 1153.076171875,
+  "ci95_paired": 52.253452092409134,
+  "mpd_as_mao": 1119.140625,
+  "mpd_as_pe": 1187.01171875,
+  "win": 78.369140625,
+  "loss": 21.630859375,
+  "deals": 8192,
+  "s": 76
+ },
+ "ppo_long_v1+search(K=256,argmax)|trucorunner": {
+  "mpd": 265.5029296875,
+  "ci95_paired": 33.58388416469097,
+  "mpd_as_mao": 191.162109375,
+  "mpd_as_pe": 339.84375,
+  "win": 60.3271484375,
+  "loss": 39.66064453125,
+  "deals": 8192,
+  "s": 70
+ },
+ "ppo_long_v1+search(K=256,argmax)|random": {
+  "mpd": 724.2431640625,
+  "ci95_paired": 87.74793416261673,
+  "mpd_as_mao": 583.49609375,
+  "mpd_as_pe": 864.990234375,
+  "win": 38.5009765625,
+  "loss": 61.4990234375,
+  "deals": 8192,
+  "s": 70
+ },
+ "ppo_long_v1+search(K=256,argmax)|maxcard": {
+  "mpd": 746.7041015625,
+  "ci95_paired": 54.254249930381775,
+  "mpd_as_mao": 650.146484375,
+  "mpd_as_pe": 843.26171875,
+  "win": 56.53076171875,
+  "loss": 43.408203125,
+  "deals": 8192,
+  "s": 74
+ },
+ "ppo_long_v1+search(K=256,argmax)|maniac": {
+  "mpd": 1032.1044921875,
+  "ci95_paired": 132.92607098817825,
+  "mpd_as_mao": 765.13671875,
+  "mpd_as_pe": 1299.072265625,
+  "win": 19.17724609375,
+  "loss": 80.82275390625,
+  "deals": 8192,
+  "s": 56
+ },
+ "ppo_long_v1+search(K=48,bayes,b=3)|ppo_exploit_v1": {
+  "mpd": -104.6142578125,
+  "ci95_paired": 61.917429119348526,
+  "mpd_as_mao": -172.8515625,
+  "mpd_as_pe": -36.376953125,
+  "win": 46.2890625,
+  "loss": 53.69873046875,
+  "deals": 8192,
+  "s": 45
+ }
+}

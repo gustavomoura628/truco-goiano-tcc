@@ -1,0 +1,20 @@
+# Core simulator, PPO training, LBR & 1-ply search
+torch>=2.1
+numpy>=1.24
+
+# Verification test suite
+pytest>=6.2
+
+# Interactive web demo (truco-app/)
+fastapi>=0.110
+uvicorn[standard]>=0.29
+segno>=1.6
+
+# Thesis figure reproduction (figures/make_thesis_figures.py)
+matplotlib>=3.7
+scipy>=1.10
+
+# Optional: needed only to run the OpenSpiel port & Victor equivalence check
+# (src/simple_truco.py and src/test_equivalence.py). Deep CFR inference in
+# src/deepcfr_adapter.py has a pure-PyTorch fallback and works without it.
+# open_spiel

@@ -1,0 +1,633 @@
+{
+ "ppo_long_v1/ex0": {
+  "lbr_mpd": 99.1,
+  "ci95": 56.9,
+  "leak": {
+   "lbr_mpd": 99.1,
+   "deals": 4096,
+   "by_type": [
+    {
+     "type": "no raise (card play only)",
+     "freq": 0.1863,
+     "mean_pts": -0.043,
+     "contrib_mpd": -8.1,
+     "ex_strong": 0.5623,
+     "df_strong": 0.4587
+    },
+    {
+     "type": "exploiter raised first -> showdown",
+     "freq": 0.1033,
+     "mean_pts": 1.865,
+     "contrib_mpd": 192.6,
+     "ex_strong": 0.8818,
+     "df_strong": 0.8345
+    },
+    {
+     "type": "exploiter raised first -> exploiter folds",
+     "freq": 0.0183,
+     "mean_pts": -2.947,
+     "contrib_mpd": -54.0,
+     "ex_strong": 0.76,
+     "df_strong": 0.92
+    },
+    {
+     "type": "exploiter raised first -> defender folds",
+     "freq": 0.177,
+     "mean_pts": 1.033,
+     "contrib_mpd": 182.9,
+     "ex_strong": 0.8897,
+     "df_strong": 0.2538
+    },
+    {
+     "type": "defender raised first -> showdown",
+     "freq": 0.1245,
+     "mean_pts": 0.712,
+     "contrib_mpd": 88.6,
+     "ex_strong": 0.8412,
+     "df_strong": 0.7196
+    },
+    {
+     "type": "defender raised first -> exploiter folds",
+     "freq": 0.3643,
+     "mean_pts": -1.034,
+     "contrib_mpd": -376.7,
+     "ex_strong": 0.445,
+     "df_strong": 0.8733
+    },
+    {
+     "type": "defender raised first -> defender folds",
+     "freq": 0.0264,
+     "mean_pts": 2.796,
+     "contrib_mpd": 73.7,
+     "ex_strong": 0.9074,
+     "df_strong": 0.6389
+    }
+   ],
+   "ex_strong_frac": 0.658,
+   "mpd_ex_strong": 559.2,
+   "mpd_ex_weak": -785.9,
+   "ex_raises_per_deal": 0.357,
+   "df_raises_per_deal": 0.571,
+   "ex_raised_first": 0.2986,
+   "df_raised_first": 0.5151,
+   "df_fold_rate_vs_ex_weak": 0.5455,
+   "df_fold_rate_vs_ex_strong": 0.5724,
+   "ex_fold_rate_vs_df_weak": 0.4875,
+   "ex_fold_rate_vs_df_strong": 0.7072,
+   "df_folds_while_strong_frac": 0.3037,
+   "df_fold_level_hist": {
+    "3": 719,
+    "6": 108,
+    "9": 6
+   },
+   "pot_end": {
+    "1": 0.7271,
+    "3": 0.229,
+    "6": 0.031,
+    "9": 0.0054,
+    "12": 0.0076
+   },
+   "payoff_hist": {
+    "-12": 4,
+    "-9": 5,
+    "-6": 53,
+    "-3": 355,
+    "-1": 1883,
+    "1": 1095,
+    "3": 583,
+    "6": 74,
+    "9": 17,
+    "12": 27
+   },
+   "deal_len": 8.13,
+   "tricks": 1.36
+  }
+ },
+ "ppo_long_v1/ex1": {
+  "lbr_mpd": 289.6,
+  "ci95": 55.4,
+  "leak": {
+   "lbr_mpd": 289.6,
+   "deals": 4096,
+   "by_type": [
+    {
+     "type": "no raise (card play only)",
+     "freq": 0.1858,
+     "mean_pts": 0.125,
+     "contrib_mpd": 23.2,
+     "ex_strong": 0.5572,
+     "df_strong": 0.4941
+    },
+    {
+     "type": "exploiter raised first -> showdown",
+     "freq": 0.1372,
+     "mean_pts": 1.543,
+     "contrib_mpd": 211.7,
+     "ex_strong": 0.8078,
+     "df_strong": 0.8701
+    },
+    {
+     "type": "exploiter raised first -> exploiter folds",
+     "freq": 0.0303,
+     "mean_pts": -3.016,
+     "contrib_mpd": -91.3,
+     "ex_strong": 0.6048,
+     "df_strong": 0.9758
+    },
+    {
+     "type": "exploiter raised first -> defender folds",
+     "freq": 0.2812,
+     "mean_pts": 1.033,
+     "contrib_mpd": 290.5,
+     "ex_strong": 0.8394,
+     "df_strong": 0.3637
+    },
+    {
+     "type": "defender raised first -> showdown",
+     "freq": 0.0916,
+     "mean_pts": 0.656,
+     "contrib_mpd": 60.1,
+     "ex_strong": 0.744,
+     "df_strong": 0.768
+    },
+    {
+     "type": "defender raised first -> exploiter folds",
+     "freq": 0.2544,
+     "mean_pts": -1.019,
+     "contrib_mpd": -259.3,
+     "ex_strong": 0.4069,
+     "df_strong": 0.9002
+    },
+    {
+     "type": "defender raised first -> defender folds",
+     "freq": 0.0195,
+     "mean_pts": 2.8,
+     "contrib_mpd": 54.7,
+     "ex_strong": 0.85,
+     "df_strong": 0.75
+    }
+   ],
+   "ex_strong_frac": 0.657,
+   "mpd_ex_strong": 804.9,
+   "mpd_ex_weak": -697.5,
+   "ex_raises_per_deal": 0.493,
+   "df_raises_per_deal": 0.43,
+   "ex_raised_first": 0.4487,
+   "df_raised_first": 0.3655,
+   "df_fold_rate_vs_ex_weak": 0.5383,
+   "df_fold_rate_vs_ex_strong": 0.6258,
+   "ex_fold_rate_vs_df_weak": 0.4553,
+   "ex_fold_rate_vs_df_strong": 0.6944,
+   "df_folds_while_strong_frac": 0.3888,
+   "df_fold_level_hist": {
+    "3": 1142,
+    "6": 80,
+    "9": 10
+   },
+   "pot_end": {
+    "1": 0.7212,
+    "3": 0.2397,
+    "6": 0.0286,
+    "9": 0.0056,
+    "12": 0.0049
+   },
+   "payoff_hist": {
+    "-9": 6,
+    "-6": 44,
+    "-3": 412,
+    "-1": 1376,
+    "0": 1,
+    "1": 1578,
+    "3": 569,
+    "6": 73,
+    "9": 17,
+    "12": 20
+   },
+   "deal_len": 8.11,
+   "tricks": 1.35
+  }
+ },
+ "ppo_long_v1/mean": 194.4,
+ "ppo_long_v2/ex0": {
+  "lbr_mpd": 107.7,
+  "ci95": 55.1,
+  "leak": {
+   "lbr_mpd": 107.7,
+   "deals": 4096,
+   "by_type": [
+    {
+     "type": "no raise (card play only)",
+     "freq": 0.1802,
+     "mean_pts": -0.014,
+     "contrib_mpd": -2.4,
+     "ex_strong": 0.5528,
+     "df_strong": 0.4268
+    },
+    {
+     "type": "exploiter raised first -> showdown",
+     "freq": 0.1094,
+     "mean_pts": 2.129,
+     "contrib_mpd": 232.9,
+     "ex_strong": 0.8996,
+     "df_strong": 0.8326
+    },
+    {
+     "type": "exploiter raised first -> exploiter folds",
+     "freq": 0.0173,
+     "mean_pts": -3.085,
+     "contrib_mpd": -53.5,
+     "ex_strong": 0.7465,
+     "df_strong": 0.9155
+    },
+    {
+     "type": "exploiter raised first -> defender folds",
+     "freq": 0.1902,
+     "mean_pts": 1.074,
+     "contrib_mpd": 204.3,
+     "ex_strong": 0.9089,
+     "df_strong": 0.2426
+    },
+    {
+     "type": "defender raised first -> showdown",
+     "freq": 0.0923,
+     "mean_pts": 0.611,
+     "contrib_mpd": 56.4,
+     "ex_strong": 0.8148,
+     "df_strong": 0.7804
+    },
+    {
+     "type": "defender raised first -> exploiter folds",
+     "freq": 0.3872,
+     "mean_pts": -1.026,
+     "contrib_mpd": -397.5,
+     "ex_strong": 0.459,
+     "df_strong": 0.877
+    },
+    {
+     "type": "defender raised first -> defender folds",
+     "freq": 0.0234,
+     "mean_pts": 2.875,
+     "contrib_mpd": 67.4,
+     "ex_strong": 0.9062,
+     "df_strong": 0.6979
+    }
+   ],
+   "ex_strong_frac": 0.658,
+   "mpd_ex_strong": 571.4,
+   "mpd_ex_weak": -784.4,
+   "ex_raises_per_deal": 0.374,
+   "df_raises_per_deal": 0.558,
+   "ex_raised_first": 0.3169,
+   "df_raised_first": 0.5029,
+   "df_fold_rate_vs_ex_weak": 0.5405,
+   "df_fold_rate_vs_ex_strong": 0.5753,
+   "ex_fold_rate_vs_df_weak": 0.6147,
+   "ex_fold_rate_vs_df_strong": 0.7436,
+   "df_folds_while_strong_frac": 0.2926,
+   "df_fold_level_hist": {
+    "3": 765,
+    "6": 95,
+    "9": 14,
+    "12": 1
+   },
+   "pot_end": {
+    "1": 0.7549,
+    "3": 0.198,
+    "6": 0.0352,
+    "9": 0.0071,
+    "12": 0.0049
+   },
+   "payoff_hist": {
+    "-9": 5,
+    "-6": 49,
+    "-3": 310,
+    "-1": 1954,
+    "0": 1,
+    "1": 1138,
+    "3": 500,
+    "6": 95,
+    "9": 24,
+    "12": 20
+   },
+   "deal_len": 7.84,
+   "tricks": 1.27
+  }
+ },
+ "ppo_long_v2/ex1": {
+  "lbr_mpd": 313.5,
+  "ci95": 54.4,
+  "leak": {
+   "lbr_mpd": 313.5,
+   "deals": 4096,
+   "by_type": [
+    {
+     "type": "no raise (card play only)",
+     "freq": 0.1851,
+     "mean_pts": 0.106,
+     "contrib_mpd": 19.5,
+     "ex_strong": 0.4947,
+     "df_strong": 0.4749
+    },
+    {
+     "type": "exploiter raised first -> showdown",
+     "freq": 0.1387,
+     "mean_pts": 1.717,
+     "contrib_mpd": 238.0,
+     "ex_strong": 0.8644,
+     "df_strong": 0.8539
+    },
+    {
+     "type": "exploiter raised first -> exploiter folds",
+     "freq": 0.0242,
+     "mean_pts": -2.919,
+     "contrib_mpd": -70.6,
+     "ex_strong": 0.6465,
+     "df_strong": 0.9697
+    },
+    {
+     "type": "exploiter raised first -> defender folds",
+     "freq": 0.2791,
+     "mean_pts": 1.055,
+     "contrib_mpd": 294.4,
+     "ex_strong": 0.8556,
+     "df_strong": 0.35
+    },
+    {
+     "type": "defender raised first -> showdown",
+     "freq": 0.0762,
+     "mean_pts": 0.942,
+     "contrib_mpd": 71.8,
+     "ex_strong": 0.7308,
+     "df_strong": 0.8109
+    },
+    {
+     "type": "defender raised first -> exploiter folds",
+     "freq": 0.2786,
+     "mean_pts": -1.037,
+     "contrib_mpd": -288.8,
+     "ex_strong": 0.4294,
+     "df_strong": 0.9115
+    },
+    {
+     "type": "defender raised first -> defender folds",
+     "freq": 0.0183,
+     "mean_pts": 2.68,
+     "contrib_mpd": 49.1,
+     "ex_strong": 0.88,
+     "df_strong": 0.7733
+    }
+   ],
+   "ex_strong_frac": 0.6572,
+   "mpd_ex_strong": 810.2,
+   "mpd_ex_weak": -638.9,
+   "ex_raises_per_deal": 0.488,
+   "df_raises_per_deal": 0.437,
+   "ex_raised_first": 0.4419,
+   "df_raised_first": 0.373,
+   "df_fold_rate_vs_ex_weak": 0.5839,
+   "df_fold_rate_vs_ex_strong": 0.6145,
+   "ex_fold_rate_vs_df_weak": 0.5361,
+   "ex_fold_rate_vs_df_strong": 0.7118,
+   "df_folds_while_strong_frac": 0.376,
+   "df_fold_level_hist": {
+    "3": 1122,
+    "6": 74,
+    "9": 21,
+    "12": 1
+   },
+   "pot_end": {
+    "1": 0.7422,
+    "3": 0.217,
+    "6": 0.0305,
+    "9": 0.0061,
+    "12": 0.0042
+   },
+   "payoff_hist": {
+    "-12": 2,
+    "-9": 8,
+    "-6": 46,
+    "-3": 315,
+    "-1": 1484,
+    "1": 1556,
+    "3": 574,
+    "6": 79,
+    "9": 17,
+    "12": 15
+   },
+   "deal_len": 8.08,
+   "tricks": 1.34
+  }
+ },
+ "ppo_long_v2/mean": 210.6,
+ "deepcfr/ex0": {
+  "lbr_mpd": 1731.2,
+  "ci95": 150.8,
+  "leak": {
+   "lbr_mpd": 1731.2,
+   "deals": 4096,
+   "by_type": [
+    {
+     "type": "no raise (card play only)",
+     "freq": 0.1101,
+     "mean_pts": -0.672,
+     "contrib_mpd": -74.0,
+     "ex_strong": 0.2661,
+     "df_strong": 0.7627
+    },
+    {
+     "type": "exploiter raised first -> showdown",
+     "freq": 0.2053,
+     "mean_pts": 6.756,
+     "contrib_mpd": 1387.2,
+     "ex_strong": 0.8811,
+     "df_strong": 0.8549
+    },
+    {
+     "type": "exploiter raised first -> exploiter folds",
+     "freq": 0.0793,
+     "mean_pts": -1.342,
+     "contrib_mpd": -106.4,
+     "ex_strong": 0.5046,
+     "df_strong": 0.9508
+    },
+    {
+     "type": "exploiter raised first -> defender folds",
+     "freq": 0.4424,
+     "mean_pts": 1.052,
+     "contrib_mpd": 465.6,
+     "ex_strong": 0.7588,
+     "df_strong": 0.4089
+    },
+    {
+     "type": "defender raised first -> showdown",
+     "freq": 0.0439,
+     "mean_pts": 3.85,
+     "contrib_mpd": 169.2,
+     "ex_strong": 0.8111,
+     "df_strong": 0.7889
+    },
+    {
+     "type": "defender raised first -> exploiter folds",
+     "freq": 0.1162,
+     "mean_pts": -1.032,
+     "contrib_mpd": -119.9,
+     "ex_strong": 0.2899,
+     "df_strong": 0.9076
+    },
+    {
+     "type": "defender raised first -> defender folds",
+     "freq": 0.0027,
+     "mean_pts": 3.545,
+     "contrib_mpd": 9.5,
+     "ex_strong": 0.8182,
+     "df_strong": 0.5455
+    }
+   ],
+   "ex_strong_frac": 0.6575,
+   "mpd_ex_strong": 2598.6,
+   "mpd_ex_weak": 66.3,
+   "ex_raises_per_deal": 0.964,
+   "df_raises_per_deal": 0.622,
+   "ex_raised_first": 0.7271,
+   "df_raised_first": 0.1628,
+   "df_fold_rate_vs_ex_weak": 0.5494,
+   "df_fold_rate_vs_ex_strong": 0.4392,
+   "ex_fold_rate_vs_df_weak": 0.1744,
+   "ex_fold_rate_vs_df_strong": 0.3361,
+   "df_folds_while_strong_frac": 0.4098,
+   "df_fold_level_hist": {
+    "3": 1785,
+    "6": 10,
+    "9": 27,
+    "12": 1
+   },
+   "pot_end": {
+    "1": 0.7354,
+    "3": 0.0354,
+    "6": 0.0376,
+    "9": 0.0161,
+    "12": 0.1755
+   },
+   "payoff_hist": {
+    "-12": 117,
+    "-9": 13,
+    "-6": 57,
+    "-3": 81,
+    "-1": 1145,
+    "1": 1867,
+    "3": 64,
+    "6": 97,
+    "9": 53,
+    "12": 602
+   },
+   "deal_len": 7.92,
+   "tricks": 1.19
+  }
+ },
+ "deepcfr/ex1": {
+  "lbr_mpd": 2868.9,
+  "ci95": 181.2,
+  "leak": {
+   "lbr_mpd": 2868.9,
+   "deals": 4096,
+   "by_type": [
+    {
+     "type": "no raise (card play only)",
+     "freq": 0.1147,
+     "mean_pts": -0.864,
+     "contrib_mpd": -99.1,
+     "ex_strong": 0.1723,
+     "df_strong": 0.8021
+    },
+    {
+     "type": "exploiter raised first -> showdown",
+     "freq": 0.3369,
+     "mean_pts": 7.602,
+     "contrib_mpd": 2561.3,
+     "ex_strong": 0.8486,
+     "df_strong": 0.787
+    },
+    {
+     "type": "exploiter raised first -> exploiter folds",
+     "freq": 0.0442,
+     "mean_pts": -1.464,
+     "contrib_mpd": -64.7,
+     "ex_strong": 0.5083,
+     "df_strong": 0.8729
+    },
+    {
+     "type": "exploiter raised first -> defender folds",
+     "freq": 0.3503,
+     "mean_pts": 1.352,
+     "contrib_mpd": 473.6,
+     "ex_strong": 0.7714,
+     "df_strong": 0.3387
+    },
+    {
+     "type": "defender raised first -> showdown",
+     "freq": 0.0283,
+     "mean_pts": 4.345,
+     "contrib_mpd": 123.0,
+     "ex_strong": 0.7069,
+     "df_strong": 0.7845
+    },
+    {
+     "type": "defender raised first -> exploiter folds",
+     "freq": 0.1245,
+     "mean_pts": -1.029,
+     "contrib_mpd": -128.2,
+     "ex_strong": 0.2686,
+     "df_strong": 0.9294
+    },
+    {
+     "type": "defender raised first -> defender folds",
+     "freq": 0.001,
+     "mean_pts": 3.0,
+     "contrib_mpd": 2.9,
+     "ex_strong": 0.5,
+     "df_strong": 0.0
+    }
+   ],
+   "ex_strong_frac": 0.6523,
+   "mpd_ex_strong": 4299.0,
+   "mpd_ex_weak": 185.4,
+   "ex_raises_per_deal": 1.117,
+   "df_raises_per_deal": 0.841,
+   "ex_raised_first": 0.7314,
+   "df_raised_first": 0.1538,
+   "df_fold_rate_vs_ex_weak": 0.3873,
+   "df_fold_rate_vs_ex_strong": 0.2977,
+   "ex_fold_rate_vs_df_weak": 0.0898,
+   "ex_fold_rate_vs_df_strong": 0.2268,
+   "df_folds_while_strong_frac": 0.3377,
+   "df_fold_level_hist": {
+    "3": 1308,
+    "6": 4,
+    "9": 127
+   },
+   "pot_end": {
+    "1": 0.6033,
+    "3": 0.0212,
+    "6": 0.0471,
+    "9": 0.0513,
+    "12": 0.2771
+   },
+   "payoff_hist": {
+    "-12": 171,
+    "-9": 26,
+    "-6": 44,
+    "-3": 53,
+    "-1": 1105,
+    "0": 2,
+    "1": 1366,
+    "3": 34,
+    "6": 149,
+    "9": 183,
+    "12": 963
+   },
+   "deal_len": 9.35,
+   "tricks": 1.43
+  }
+ },
+ "deepcfr/mean": 2300.1
+}

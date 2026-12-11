@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Logs, temporary runs & generated figures
+*.log
+*.pid
+runs_out/
+ckpt_public/
+figures/out/
+tests/coverage_histogram.json
+
+# Interactive app runtime data
+truco-app/data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store

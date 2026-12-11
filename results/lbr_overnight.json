@@ -1,0 +1,20 @@
+{
+ "ppo_exploit_v1/ex0": {
+  "lbr_mpd": 1228.0,
+  "ci95": 87.4
+ },
+ "ppo_exploit_v1/ex1": {
+  "lbr_mpd": 1334.5,
+  "ci95": 84.3
+ },
+ "ppo_exploit_v1/mean": 1281.2,
+ "ppo_loser/ex0": {
+  "lbr_mpd": 3888.4,
+  "ci95": 111.0
+ },
+ "ppo_loser/ex1": {
+  "lbr_mpd": 3139.4,
+  "ci95": 94.5
+ },
+ "ppo_loser/mean": 3513.9
+}
